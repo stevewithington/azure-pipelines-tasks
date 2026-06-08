@@ -8,12 +8,12 @@
     "url": "https://github.com/Microsoft/vso-agent-tasks/issues"
   },
   "dependencies": {
-    "azure-pipelines-task-lib": "^3.1.0",
+    "azure-pipelines-task-lib": "^5.2.10",
     "fs-extra": "^0.30.0",
     "request": "^2.74.0",
     "glob": "7.1.0",
     "os": "^0.1.1",
-    "xml2js": "^0.4.17",
+    "xml2js": "^0.5.0",
     "cheerio": "^0.22.0",
     "strip-bom": "^3.0.0",
     "@types/node": "^10.17.0"
