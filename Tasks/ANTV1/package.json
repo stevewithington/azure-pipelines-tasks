@@ -7,10 +7,10 @@
     "url": "https://github.com/Microsoft/vso-agent-tasks/issues"
   },
   "dependencies": {
-    "azure-pipelines-task-lib": "^3.0.6-preview.0",
-    "azure-pipelines-tasks-java-common": "2.0.0-preview.0",
-    "azure-pipelines-tasks-codecoverage-tools": "2.0.0-preview.0",
-    "xml2js": "^0.4.16",
+    "azure-pipelines-task-lib": "^5.2.11",
+    "azure-pipelines-tasks-java-common": "2.272.0",
+    "azure-pipelines-tasks-codecoverage-tools": "3.276.0",
+    "xml2js": "^0.5.0",
     "@types/node": "^10.17.0",
     "@types/mocha": "^5.2.7"
   },
