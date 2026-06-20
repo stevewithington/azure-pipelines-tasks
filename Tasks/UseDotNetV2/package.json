@@ -27,12 +27,12 @@
     "@types/mocha": "^5.2.6",
     "@types/node": "^10.17.0",
     "@types/semver": "6.0.0",
-    "azure-pipelines-task-lib": "^3.0.0-preview",
-    "azure-pipelines-tasks-packaging-common": "2.0.0-preview.0",
-    "azure-pipelines-tasks-utility-common": "3.0.0-preview.0",
-    "azure-pipelines-tool-lib": "^1.0.1",
-    "semver": "6.3.0",
-    "typed-rest-client": "1.8.0"
+    "azure-pipelines-task-lib": "^5.2.11",
+    "azure-pipelines-tasks-packaging-common": "3.273.1",
+    "azure-pipelines-tasks-utility-common": "3.272.0",
+    "azure-pipelines-tool-lib": "^2.0.12",
+    "semver": "6.3.1",
+    "typed-rest-client": "1.8.1"
   },
   "devDependencies": {
     "typescript": "4.0.2"
